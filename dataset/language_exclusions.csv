@@ -1,0 +1,5 @@
+source_id,assigned,observed,side
+<urn:uuid:c48f964d-2e92-4d06-b26a-b13c06134b63>,en,it,human
+<urn:uuid:88645aaa-9a5a-47af-8c6c-7cf3408b10ff>,en,de,human
+<urn:uuid:d4bd2ce6-fdcd-451f-b10f-b2c5c0ff4b11>,ru,uk,human
+<urn:uuid:d9ab4fbb-2175-460f-a22f-bbf365dc00d8>,ru,ru+uk,generated

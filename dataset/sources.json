@@ -1,0 +1,342 @@
+{
+  "code-en": {
+    "key": "code-en",
+    "n": 1035,
+    "sha256": "aab7d2818e0090239904279e3c1705306bae7b21d6f4af49323f3f65bae8f1b4",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/stackoverflow.com/documents/00000_se.jsonl.gz"
+  },
+  "code-ru": {
+    "key": "code-ru",
+    "n": 2701,
+    "sha256": "6e24b371e4b46bc7b75b9271772036004b768a8e8a6e1ee7e7e0c587eba96b13",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/ru.stackoverflow.com/documents/00000_se.jsonl.gz"
+  },
+  "en": {
+    "file": "data/CC-MAIN-2021-43/000_00003.parquet",
+    "groups": [
+      {
+        "end": 212175154,
+        "group": 99,
+        "n": 1000,
+        "path": "data/corpus/sources/en/99.parquet",
+        "sha256": "ddceb47e2d7cfa50b6781a9c251d0c1caf37ab3a8e98360d492d3d7875c8ef6b",
+        "start": 210179915
+      },
+      {
+        "end": 1203561133,
+        "group": 567,
+        "n": 1000,
+        "path": "data/corpus/sources/en/567.parquet",
+        "sha256": "725270b2e20bcf5b1231d4c870898b59897a28980ea04a4552c2d3b89b3aa78b",
+        "start": 1201436688
+      },
+      {
+        "end": 1173732228,
+        "group": 553,
+        "n": 1000,
+        "path": "data/corpus/sources/en/553.parquet",
+        "sha256": "ec66ca2aaa833e83be27e8d1516827228c4ce5155685cd590971e991ab254869",
+        "start": 1171490955
+      },
+      {
+        "end": 1582132433,
+        "group": 745,
+        "n": 1000,
+        "path": "data/corpus/sources/en/745.parquet",
+        "sha256": "531a032723ef093ce1c10292614ac2c0ba5c39e18cc6f1eca798f84331184e73",
+        "start": 1580016688
+      },
+      {
+        "end": 1653666330,
+        "group": 779,
+        "n": 1000,
+        "path": "data/corpus/sources/en/779.parquet",
+        "sha256": "2c0240639012e2e73afd8c9ddedc8fbad6c93ae5d5ba62481ce9c14a538514b0",
+        "start": 1651701106
+      },
+      {
+        "end": 2042329091,
+        "group": 961,
+        "n": 1000,
+        "path": "data/corpus/sources/en/961.parquet",
+        "sha256": "fe89ad383da22375332002a252d477df66b36ab3003a640f989d5adf7cd7f28d",
+        "start": 2040132474
+      },
+      {
+        "end": 1396687021,
+        "group": 658,
+        "n": 1000,
+        "path": "data/corpus/sources/en/658.parquet",
+        "sha256": "3cf5dc1b6bedacb7ef10ef7975aafe88badbe3fb076d4be4f609b8b21906d3cd",
+        "start": 1394769514
+      },
+      {
+        "end": 1624513107,
+        "group": 765,
+        "n": 1000,
+        "path": "data/corpus/sources/en/765.parquet",
+        "sha256": "81ee115016f6a8d287bd658bfbb9eba111650849d2e0a0e3fc47bc69ad0f74e6",
+        "start": 1622597767
+      },
+      {
+        "end": 564913233,
+        "group": 266,
+        "n": 1000,
+        "path": "data/corpus/sources/en/266.parquet",
+        "sha256": "5ec590a1453ee6379378be1db319266611c47e6d02fb6aa67387c247f4591385",
+        "start": 562877254
+      },
+      {
+        "end": 453273583,
+        "group": 213,
+        "n": 1000,
+        "path": "data/corpus/sources/en/213.parquet",
+        "sha256": "842256902d72e7bc8a4c3c88ab7cbc90d4ded1499f2844cea55b75a98e70253e",
+        "start": 451443125
+      },
+      {
+        "end": 267434075,
+        "group": 125,
+        "n": 1000,
+        "path": "data/corpus/sources/en/125.parquet",
+        "sha256": "1b311d7b2f63bf05f56b04b9a9a24837ae69baf112ea0cbeda1d336535748146",
+        "start": 265022536
+      },
+      {
+        "end": 478461190,
+        "group": 225,
+        "n": 1000,
+        "path": "data/corpus/sources/en/225.parquet",
+        "sha256": "596a4c3f946b5b41fcc8884eec9ecd6375300baa28c9f8b6ffafc9db6eb53f6f",
+        "start": 476450207
+      },
+      {
+        "end": 184201975,
+        "group": 86,
+        "n": 1000,
+        "path": "data/corpus/sources/en/86.parquet",
+        "sha256": "6ce24ddcb0729cf6f8d667bc32962be829d51eeab07b1b5f02e190c976ffd2fc",
+        "start": 182082857
+      },
+      {
+        "end": 566762334,
+        "group": 267,
+        "n": 1000,
+        "path": "data/corpus/sources/en/267.parquet",
+        "sha256": "a05738851a6cda699f60b493c93cbc69172b42e7a329a5d3a1c670894fd6c6b5",
+        "start": 564913233
+      },
+      {
+        "end": 2064105152,
+        "group": 971,
+        "n": 1000,
+        "path": "data/corpus/sources/en/971.parquet",
+        "sha256": "896d0f9b5738dd9f2e84e339277f7f7b83fcbf42c110ee255a3d7932e99752e1",
+        "start": 2062062439
+      },
+      {
+        "end": 1828018163,
+        "group": 861,
+        "n": 1000,
+        "path": "data/corpus/sources/en/861.parquet",
+        "sha256": "03b2fa5f4d3eecd3a314be1f905a4c64f233d62e658a0abcff7e7976de711ca1",
+        "start": 1825710412
+      }
+    ],
+    "key": "en",
+    "repo": "HuggingFaceFW/fineweb",
+    "revision": "9bb295ddab0e05d785b879661af7260fed5140fc"
+  },
+  "forum-en": {
+    "key": "forum-en",
+    "n": 2512,
+    "sha256": "d1b151c3754684d90d26e67b7674dcb7f866df91cd6c8a61b37ee38d7140644b",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/meta.stackexchange.com/documents/00000_se.jsonl.gz"
+  },
+  "forum-ru": {
+    "key": "forum-ru",
+    "n": 1947,
+    "sha256": "c6dde0f27904594309c9c11fafe5c727eaba012b4d4813bfadcde003c43bd5e4",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/ru.meta.stackoverflow.com/documents/00000_se.jsonl.gz"
+  },
+  "qa-en": {
+    "key": "qa-en",
+    "n": 1533,
+    "sha256": "4869075cf05f11d9466050d06b275e31568ca183b94c4859e7b92a664223bf2a",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/english.stackexchange.com/documents/00000_se.jsonl.gz"
+  },
+  "qa-ru": {
+    "key": "qa-ru",
+    "n": 2439,
+    "sha256": "75200cf4dbac656161d66fd204e9825b13d67ed9f1fb9528083be7b4a0f3e874",
+    "url": "https://huggingface.co/datasets/common-pile/stackexchange/resolve/5ec3aa2e65b7c61b7c18f1ff18ccbc4d3279a23c/rus.stackexchange.com/documents/00000_se.jsonl.gz"
+  },
+  "ru": {
+    "file": "data/rus_Cyrl/train/000_00003.parquet",
+    "groups": [
+      {
+        "end": 338647447,
+        "group": 152,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/152.parquet",
+        "sha256": "60fe5f4b764a5e7d792b6219562ad1bf2b805ec5f2240e323efa0637578aa55d",
+        "start": 336599707
+      },
+      {
+        "end": 4567382517,
+        "group": 1730,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1730.parquet",
+        "sha256": "743a4d4fb1a35e268d49f9f947d66cd21020aa809574859386facc184ca6ab61",
+        "start": 4565217973
+      },
+      {
+        "end": 3832277524,
+        "group": 1469,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1469.parquet",
+        "sha256": "13881ef59256a6688ce76978fb60ef0a5a4df70857c8b2f0968223aca3659959",
+        "start": 3830554210
+      },
+      {
+        "end": 3214528473,
+        "group": 1238,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1238.parquet",
+        "sha256": "311d8a33e90f250f069d0488222009cd6ef9c9e907a8a321d200daeeba2f15f7",
+        "start": 3211789649
+      },
+      {
+        "end": 105509004,
+        "group": 33,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/33.parquet",
+        "sha256": "c3051982d2bcd59a6eb0ee3358fff5d2679ddf60659037d85894ff05ac0e6170",
+        "start": 103129053
+      },
+      {
+        "end": 3960578633,
+        "group": 1529,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1529.parquet",
+        "sha256": "f3d07cb22bf1c6209d562ae773c20e7810f0f811a9b39793ac91dc5a5e3c9aea",
+        "start": 3956952551
+      },
+      {
+        "end": 3700026334,
+        "group": 1427,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1427.parquet",
+        "sha256": "5f76d3b65699f9bb3bfec52de7d20e2192b81a26d1dd76ec59f6a23d20982874",
+        "start": 3697027301
+      },
+      {
+        "end": 1203155082,
+        "group": 492,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/492.parquet",
+        "sha256": "bd93cbe6e77cc1fcc45ca671d6126492679a8b10f9e78346c4c05225f96ba091",
+        "start": 1201409757
+      },
+      {
+        "end": 122784042,
+        "group": 42,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/42.parquet",
+        "sha256": "ad466da6a656071412c93456103facae5cc2a44acfbca5d73bf0df9db172eb9e",
+        "start": 120936207
+      },
+      {
+        "end": 2702554155,
+        "group": 1006,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1006.parquet",
+        "sha256": "7c5d7e4d4dfd73bdceee1b5bceec0140b880ecf4703a55c6fb97c88943d1f5d4",
+        "start": 2699784086
+      },
+      {
+        "end": 1195449624,
+        "group": 488,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/488.parquet",
+        "sha256": "40a3cd6ba852f104301c02fce918e8b2efbb07399b5097011dee507d2685f847",
+        "start": 1193539613
+      },
+      {
+        "end": 1586386514,
+        "group": 634,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/634.parquet",
+        "sha256": "983fbc1f826da3b49d99b6cfa0de91e39e721ca919a90a667f8220ec3adddf95",
+        "start": 1584259474
+      },
+      {
+        "end": 4298666709,
+        "group": 1643,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1643.parquet",
+        "sha256": "17db89a62c313cd681abd59e6a26b8fa15b32402aecd9bbc40c975c69f56bd39",
+        "start": 4294934330
+      },
+      {
+        "end": 192970683,
+        "group": 77,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/77.parquet",
+        "sha256": "347ae193be28b555991b2ac255dc66ebffc5dadbf54f6a606036d001865d44d3",
+        "start": 191025229
+      },
+      {
+        "end": 3047859063,
+        "group": 1160,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/1160.parquet",
+        "sha256": "179cbdf894a23df39e857e97c9ebfb10595528e8df522144557551982726e769",
+        "start": 3045843293
+      },
+      {
+        "end": 1235709066,
+        "group": 511,
+        "n": 1000,
+        "path": "data/corpus/sources/ru/511.parquet",
+        "sha256": "7c01fa891b8fe5834cc447a90dc92530faca67291e9e9a41d8f936638faa9af5",
+        "start": 1233931030
+      }
+    ],
+    "key": "ru",
+    "repo": "HuggingFaceFW/fineweb-2",
+    "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9"
+  },
+  "science-en": {
+    "file": "data/en-00000-of-00001.parquet",
+    "groups": [
+      {
+        "end": 15437173,
+        "group": 28,
+        "n": 1000,
+        "path": "data/corpus/sources/science-en/28.parquet",
+        "sha256": "4b8330639962fcf24bce6712554f0bd0fac37d96ffc614ba47563182a58e1688",
+        "start": 14919638
+      }
+    ],
+    "key": "science-en",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench",
+    "revision": "9401420f018a5cb7767c0263141ed6c8863f433b"
+  },
+  "science-ru": {
+    "file": "data/ru-00000-of-00001.parquet",
+    "groups": [
+      {
+        "end": 79479785,
+        "group": 103,
+        "n": 1000,
+        "path": "data/corpus/sources/science-ru/103.parquet",
+        "sha256": "09073b74b19257279a690fa52e0b578b52338ff55235af901cbf897bde353dd1",
+        "start": 78715087
+      }
+    ],
+    "key": "science-ru",
+    "repo": "mlsa-iai-msu-lab/ru_sci_bench",
+    "revision": "9401420f018a5cb7767c0263141ed6c8863f433b"
+  }
+}
